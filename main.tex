@@ -1,6 +1,6 @@
 
 %-------------------------
-% Amjad Khan Resume - ATS v3
+% Amjad Khan Resume - ATS v5
 %-------------------------
 
 \documentclass[a4paper,10pt]{article}
@@ -36,9 +36,13 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
+% Slightly increase default body font
+\AtBeginDocument{\fontsize{10.3}{12.2}\selectfont}
+
 %---------- SECTION FORMATTING ----------
 \titleformat{\section}{
-  \vspace{-5pt}\raggedright\large\bfseries
+  \vspace{-5pt}\raggedright
+  \fontsize{11.5}{13}\selectfont\bfseries
 }{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
 %---------- CUSTOM COMMANDS ----------
@@ -73,8 +77,11 @@
 
 %---------- HEADER ----------
 \begin{center}
-    {\Huge \textbf{AMJAD KHAN}} \\ \vspace{3pt}
-    {\fontsize{12}{14}\selectfont\textbf{Full Stack Developer}}\\[1pt]
+    {\fontsize{23}{26}\selectfont\textbf{AMJAD KHAN}} \\ \vspace{3pt}
+
+    {\fontsize{12.5}{14}\selectfont\textbf{Full Stack Developer}}\\[1pt]
+
+    \normalsize
     +91-9756859054 ~|~
     \href{mailto:amjadkhann.tech@gmail.com}
     {amjadkhann.tech@gmail.com} ~|~
@@ -171,8 +178,6 @@ and improve application reliability.
 Actions CI/CD workflows} to automate build and deployment
 processes.
 
-
-
 \resumeItemListEnd
 
 \vspace{2pt}
@@ -200,8 +205,6 @@ and REST APIs for client-server file handling.
 
 \item Managed frontend application state using
 \textbf{Redux Toolkit and Context API}.
-
-
 
 \resumeItemListEnd
 
@@ -237,8 +240,7 @@ Object-Oriented Programming
 
 \resumeSubHeadingListStart
 
-\item \textbf{Problem Solving:} Solved 200+ problems on
-LeetCode and GeeksforGeeks, strengthening algorithmic
+\item \textbf{Problem Solving:} Solved 200+ problems and  strengthening algorithmic
 and problem-solving skills.
 
 \item \textbf{Testing and Debugging:} Debugged and tested
