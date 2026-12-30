@@ -1,0 +1,265 @@
+
+%-------------------------
+% Amjad Khan Resume - ATS v3
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+%---------- PAGE STYLE ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%---------- PAGE MARGINS ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%---------- SECTION FORMATTING ----------
+\titleformat{\section}{
+  \vspace{-5pt}\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+%---------- CUSTOM COMMANDS ----------
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.1in, label={}, itemsep=-2pt]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.18in, itemsep=-3pt, topsep=2pt]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-2pt}
+}
+
+%=========================
+% DOCUMENT START
+%=========================
+\begin{document}
+
+%---------- HEADER ----------
+\begin{center}
+    {\Huge \textbf{AMJAD KHAN}} \\ \vspace{3pt}
+    {\fontsize{12}{14}\selectfont\textbf{Full Stack Developer}}\\[1pt]
+    +91-9756859054 ~|~
+    \href{mailto:amjadkhann.tech@gmail.com}
+    {amjadkhann.tech@gmail.com} ~|~
+    Bareilly, Uttar Pradesh, India \\
+
+    \href{https://www.linkedin.com/in/amjad-khan-209363320/}
+    {LinkedIn} ~|~
+    \href{https://github.com/Amjadkhan9756}
+    {GitHub} ~|~
+    \href{https://leetcode.com/u/amjadkhan9756/}
+    {LeetCode} ~|~
+    \href{https://www.geeksforgeeks.org/profile/amjadkhaaejh?tab=activity}
+    {GeeksforGeeks}
+\end{center}
+
+\vspace{-10pt}
+
+%---------- SUMMARY ----------
+\section{Professional Summary}
+
+Full Stack Developer with a \textbf{2-month industry internship}
+and hands-on experience building \textbf{full-stack web applications}
+using React.js, Next.js, Node.js, Express.js, and MongoDB.
+Experienced in REST API development, JWT authentication,
+database management, and responsive frontend development.
+Solved \textbf{200+ DSA problems} on LeetCode and GeeksforGeeks.
+
+%---------- EDUCATION ----------
+\section{Education}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {Shri Ram Murti Smarak College of Engineering \& Technology}
+    {Bareilly, Uttar Pradesh}
+    {Bachelor of Technology in Computer Science and Engineering}
+    {Expected 2027}
+
+\resumeSubHeadingListEnd
+
+\vspace{-6pt}
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+
+\textbf{Vitsoft Solutions Pvt. Ltd. -- Full Stack Developer Intern}
+\hfill {\small June 2026 -- August 2026}
+
+\resumeItemListStart
+
+\item Developed features for \textbf{MERN stack web applications}
+in an Agile team, contributing to React.js frontend and
+Express.js backend functionality.
+
+\item Built \textbf{responsive React.js interfaces} and integrated
+REST APIs to retrieve, display, and update application data.
+
+\item Implemented \textbf{Express.js and MongoDB services},
+including CRUD operations, user authentication, and
+secured API endpoints.
+
+\item Collaborated with developers using \textbf{Git and GitHub}
+for version control, code reviews, and team-based development.
+
+\resumeItemListEnd
+
+\vspace{-4pt}
+
+%---------- PROJECTS ----------
+\section{Projects}
+
+\textbf{BorrowItems -- Social Borrowing Platform}
+\hfill
+\href{https://borrow-items.vercel.app/}{Live Demo}
+
+\resumeItemListStart
+
+\item \textbf{Tech Stack:} TypeScript, React.js, Node.js,
+Express.js, MongoDB, REST APIs, JWT, OAuth 2.0,
+Docker, GitHub Actions, CI/CD.
+
+\item Developed a \textbf{location-based borrowing and lending
+platform} that enables users to discover and borrow items
+instead of purchasing them.
+
+\item Worked on API and database query optimization to reduce
+unnecessary processing and improve application response times.
+
+\item Implemented \textbf{backend automated tests} to validate
+authentication middleware, handle invalid and expired tokens,
+and improve application reliability.
+
+\item Configured \textbf{Docker containerization and GitHub
+Actions CI/CD workflows} to automate build and deployment
+processes.
+
+
+
+\resumeItemListEnd
+
+\vspace{2pt}
+
+\textbf{postBlogs -- Social Blog Platform}
+\hfill
+\href{https://post-blogs-ten.vercel.app/dashboard}{Live Demo}
+
+\resumeItemListStart
+
+\item \textbf{Tech Stack:} JavaScript, Next.js 15, Redux Toolkit,
+Context API, Node.js, Express 5, MongoDB, Multer,
+Bcrypt, JWT.
+
+\item Built a \textbf{full-stack social blogging platform}
+using Next.js 15, Express 5, and MongoDB, enabling users
+to create accounts, publish blogs, and send friend requests.
+
+\item Implemented \textbf{JWT authentication and Bcrypt
+password hashing} to secure user credentials and
+authentication workflows.
+
+\item Developed a \textbf{media upload pipeline using Multer}
+and REST APIs for client-server file handling.
+
+\item Managed frontend application state using
+\textbf{Redux Toolkit and Context API}.
+
+
+
+\resumeItemListEnd
+
+\vspace{-4pt}
+
+%---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+
+\resumeSubHeadingListStart
+
+\item \textbf{Languages:} JavaScript, TypeScript, Java
+
+\item \textbf{Frontend:} React.js, Next.js, Redux Toolkit,
+Context API, HTML5, CSS3, Tailwind CSS, Material UI
+
+\item \textbf{Backend:} Node.js, Express.js, REST APIs,
+JWT Authentication, OAuth 2.0
+
+\item \textbf{Databases:} MongoDB, Mongoose, PostgreSQL
+
+\item \textbf{DevOps and Tools:} Docker, Git, GitHub,
+GitHub Actions, CI/CD
+
+\item \textbf{Core CS:} Data Structures and Algorithms,
+Object-Oriented Programming
+
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+%---------- ACHIEVEMENTS ----------
+\section{Technical Achievements}
+
+\resumeSubHeadingListStart
+
+\item \textbf{Problem Solving:} Solved 200+ problems on
+LeetCode and GeeksforGeeks, strengthening algorithmic
+and problem-solving skills.
+
+\item \textbf{Testing and Debugging:} Debugged and tested
+frontend and backend applications, resolving runtime,
+logical, API, and integration issues.
+
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+%---------- CERTIFICATIONS ----------
+\section{Certifications}
+
+\resumeSubHeadingListStart
+
+\item \textbf{MERN Stack Advanced Training}
+-- Vitsoft Solutions Pvt. Ltd.
+\hfill
+\href{https://github.com/Amjadkhan9756/certification/blob/main/Amjadkhann.pdf}
+{View Certificate}
+
+\resumeSubHeadingListEnd
+
+\end{document}
