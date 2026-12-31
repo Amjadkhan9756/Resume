@@ -1,4 +1,3 @@
-
 %-------------------------
 % Amjad Khan Resume - ATS v5
 %-------------------------
@@ -25,11 +24,11 @@
 \renewcommand{\footrulewidth}{0pt}
 
 %---------- PAGE MARGINS ----------
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-0.7in}
-\addtolength{\textheight}{1.4in}
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.95in}
 
 \urlstyle{same}
 \raggedbottom
@@ -37,12 +36,12 @@
 \setlength{\tabcolsep}{0in}
 
 % Slightly increase default body font
-\AtBeginDocument{\fontsize{10.3}{12.2}\selectfont}
+\AtBeginDocument{\fontsize{10.85}{12.6}\selectfont}
 
 %---------- SECTION FORMATTING ----------
 \titleformat{\section}{
   \vspace{-5pt}\raggedright
-  \fontsize{11.5}{13}\selectfont\bfseries
+  \fontsize{12.3}{14.3}\selectfont\bfseries
 }{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
 %---------- CUSTOM COMMANDS ----------
@@ -50,7 +49,7 @@
   \vspace{-1pt}\item
     \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textbf{#2} \\
-      \textit{\small #3} & \textit{\small #4} \\
+      \textit{\fontsize{10.1}{11.8}\selectfont #3} & \textit{\fontsize{10.1}{11.8}\selectfont #4} \\
     \end{tabular*}\vspace{-5pt}
 }
 
@@ -81,7 +80,7 @@
 
     {\fontsize{12.5}{14}\selectfont\textbf{Full Stack Developer}}\\[1pt]
 
-    \normalsize
+    \fontsize{11}{13}\selectfont
     +91-9756859054 ~|~
     \href{mailto:amjadkhann.tech@gmail.com}
     {amjadkhann.tech@gmail.com} ~|~
@@ -128,7 +127,7 @@ Solved \textbf{200+ DSA problems} on LeetCode and GeeksforGeeks.
 \section{Experience}
 
 \textbf{Vitsoft Solutions Pvt. Ltd. -- Full Stack Developer Intern}
-\hfill {\small June 2026 -- August 2026}
+\hfill {\fontsize{10.1}{11.8}\selectfont June 2026 -- August 2026}
 
 \resumeItemListStart
 
@@ -195,15 +194,12 @@ Bcrypt, JWT.
 using Next.js 15, Express 5, and MongoDB, enabling users
 to create accounts, publish blogs, and send friend requests.
 
-\item Implemented \textbf{JWT authentication and Bcrypt
-password hashing} to secure user credentials and
-authentication workflows.
+\item Implemented \textbf{JWT authentication} to secure user credentials and
+ Managed frontend application state using \textbf{Redux Toolkit and Context API}.
 
 \item Developed a \textbf{media upload pipeline using Multer}
 and REST APIs for client-server file handling.
 
-\item Managed frontend application state using
-\textbf{Redux Toolkit and Context API}.
 
 \resumeItemListEnd
 
